@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    width: 970px;
+    margin: 0 auto;
+}
+.container {
+    background-color:#245075 ;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+img {
+    height: 100px;
+}
+.text-search-box {
+    display: flex;
+    flex-wrap: wrap;
+    flex-flow: column;
+    align-items: flex-end;
+}
+.text-size {
+    color:#fafeff ;
+    font-weight: normal;
+    margin-right: 20px;
+}
+.text-size a {
+    color:#c5b128 ;
+}
+.search-box {
+    background-color:#444444 ;
+    border-radius: 10px;
+    height: 50px;
+    width: 250px;
+    box-shadow: 2px 2px 4px black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 5px;
+}
+#search{
+    height: 35px;
+    width: 150px;
+    text-align: center;
+    border: 2px inset #eeeeee;
+    
+}
+.search-box button {
+    height: 30px;
+    width: 40px;
+    border: 2px outset #eeeeee;
+    background-color: #245075;
+    border-radius: 5px;
+    color: #fafeff;
+}
+.nav-bar {
+    background-color:#447cad ;
+    height: 40px;
+    align-content: center;
+    width: 900px; 
+    margin: auto;
+    border-radius: 5px;
+    box-shadow: 2px 2px 2px black;
+}
+.nav-links {
+    display: flex;
+    color: #fafeff;
+    list-style: none;
+    justify-content: space-evenly;
+    font-size: 20px;
+}
+.header-article ,main {
+    display: flex;
+    width: 900px;
+    margin: 10px auto;
+
+}
+.side-nav {
+    flex: 1;
+    color: #c5b128;
+    list-style: inside ;
+    text-align: center;
+}
+.side-nav li {
+    margin-bottom: 5px;
+    
+}
+.side-nav a {
+    color: #fafeff;
+    
+}
+.discription {
+    flex: 2;
+    text-align: center;
+    color: #fafeff;
+    margin-bottom: 15px;
+}
+.discription p {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+.discription .yellow {
+    color: #c5b128;
+    font-size: 18px;
+}
+
+.rigth-article ,.left-article {
+    text-align: center;
+    
+    border-top: 3px solid #72a8d7 ;
+    padding: 5px;
+}
+.left-article { 
+    margin-right: 30px;
+}
+.rigth-article p span {
+    color: #72a8d7;
+}
+.article-list {
+    text-decoration: none;
+    list-style: square;
+}
+.article-list a {
+    color: #72a8d7;
+    text-decoration: none;
+}
+footer {
+    background-color: #245075;
+    height: 90px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.footer-links {
+    display: flex;
+    justify-content: space-evenly;
+}
+.footer-links a {
+    color: #87bcea;
+    text-decoration: none;
+    font-size: 20px;
+}
+footer span {
+    color:#87bcea ;
+}

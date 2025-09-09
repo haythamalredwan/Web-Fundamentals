@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 20% 80%;
+  gap: 40px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 30px;
+  position: absolute;
+  top: 0;
+  color: #474747;
+}
+.logo img {
+  height: 100px;
+}
+header h2 {
+  margin: 80px 0 15px 0;
+  padding: 0 15px;
+  font-size: 30px;
+  background-color: #3e77a6;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  color: #fcfeff;
+}
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #535353;
+  padding: 0 0 15px 15px;
+}
+.dns {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+.dns img {
+  height: 25px;
+}
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.working-hours,
+.international-phone-number {
+  font-size: 15px;
+  color: #535353;
+}
+.phone-number {
+  font-size: 30px;
+  color: #17bad9;
+}
+.contact img {
+  height: 50px;
+}
+.description {
+  padding: 15px;
+}
+.description ul,
+ol {
+  margin-left: 35px;
+  padding: 5px;
+}
+.description img {
+  width: 400px;
+  margin: 0 auto;
+  display: block;
+}
+.bottom-article {
+  border: 4px solid #3e77a6;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 5px;
+}
+.bottom-article img {
+  height: 80px;
+  width: 80px;
+}
+.btn {
+  height: 30px;
+  width: 230px;
+  color: #fcfeff;
+  font-weight: bold;
+  background-color: #3e77a6;
+  border: 0;
+  border-radius: 5px;
+  box-shadow: 2px 2px 2px #535353;
+}
+.more-resources {
+  background-color: #f27807;
+}
+.top-ad {
+  display: flex;
+  flex-direction: column;
+  row-gap: 5px;
+  padding: 15px 5px;
+  border-bottom: 1px solid #474747;
+}
+.top-ad p {
+  font-weight: bold;
+}
+.bottom-ad {
+  padding: 20px 0px;
+  position: relative;
+}
+.bottom-ad img {
+  height: 500px;
+  width: 270px;
+  box-shadow: 2px 2px 2px #535353;
+}
+.ninja-ad {
+  position: absolute;
+  top: 50px;
+  text-align: center;
+  color: #fcfeff;
+  font-size: 25px;
+}
+.ninja-ad img {
+  height: 250px;
+  width: 180px;
+  box-shadow: none;
+}
+.learn-more {
+  height: 30px;
+  width: 200px;
+  color: #fcfeff;
+  background-color: #17bad9;
+  border: 0;
+  border-radius: 5px;
+  box-shadow: 2px 2px 2px #535353;
+  font-size: 19px;
+}
+.learn-more-arrow1 {
+  color: #85e1ff;
+}
+.learn-more-arrow2 {
+  color: #b8f5ff;
+}
+.darkblue-text {
+  color: #3e77a6;
+}
+.lightblue-text {
+  color: #259b97;
+}
+.bold-text {
+  font-weight: bold;
+}
+.red-text {
+  color: red;
+}

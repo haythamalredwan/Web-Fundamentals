@@ -1,0 +1,11 @@
+Start
+
+ input number1
+ input number2
+ input number3
+
+ set avg to (number1 + number2 + number3)/3
+
+ Print avg
+ 
+End

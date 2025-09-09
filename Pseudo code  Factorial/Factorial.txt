@@ -1,0 +1,24 @@
+Start
+    set N 
+    if N < 0
+     print "Invalid input"
+     stop
+    End if
+    else
+
+    set integer = 1
+    set factorial = 1
+
+    if N=0 or N=1
+        factorial = 1
+    end if
+        
+    else
+    while integer <= N
+        factorial = factorial * integer
+        integer = integer +1
+    end while
+
+    print (the factorial of N is factorial)
+
+End

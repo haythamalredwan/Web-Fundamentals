@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+</head>
+<body>
+  <h1>Registration Form</h1>
+  <form action="#">
+    <div>
+      <label for="first_name">First Name :*</label>
+      <input type="text" name="first_name" id="first_name" required>
+    </div>
+    <div>
+      <label for="last_name">Last Name :*</label>
+      <input type="text" name="last_name" id="last_name" required>
+    </div>
+    <div>
+      <label for="email">Email Address :*</label>
+      <input type="email" name="email" id="email" required>
+    </div>
+    <div>
+      <label for="password">Password :*</label>
+      <input type="password" name="password" id="password" required>
+    </div>
+    <div>
+      <label for="confirm_password">Confirm Password :*</label>
+      <input type="password" name="confirm_password" id="confirm_password" required>
+    </div>
+    <div>
+      <label for="birthday">Birthday:</label>
+      <input type="date" name="birthday" id="birthday">
+    </div>
+    <div>
+      <h5>Gender Identity :</h5>
+      <input type="radio" name="gender" id="male">
+      <label for="male">Male</label>
+      <input type="radio" name="gender" id="female">
+      <label for="female">Female</label>
+      <input type="radio" name="gender" id="non-binary">
+      <label for="non-binary">Non-Binary</label>
+      <input type="radio" name="gender" id="not_to_say">
+      <label for="not_to_say">I prefere not to say</label>
+    </div>
+    <div>
+      <label for="description">A Short Description About Myself</label>
+      <textarea style="resize: none" name="description" id="description" cols="30" rows="3"></textarea>
+    </div>
+    <div>
+      <label for="fav_language">Favorite Language</label>
+      <select name="fav_language" id="fav_language">
+        <option>JavaScript</option>
+        <option>PHP</option>
+        <option>Python</option>
+        <option>C++</option>
+        <option>Java</option>
+      </select>
+    </div>
+    <div>
+      <input type="checkbox" name="email_ad" id="email_ad">
+      <label for="email_ad">Yes, I would like to receive periodic email updates</label>
+    </div>
+    <input type="submit" value="Create account">
+  </form>
+  <p><small>*Indicates a required field</small></p>
+</body>
+</html>

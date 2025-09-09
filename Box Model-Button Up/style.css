@@ -1,0 +1,31 @@
+#search-button{
+    color: #139c9e;
+    font-weight: bold;
+    background-color: #f5f5f5;
+    width: 150px;
+    height: 30px;
+    border: 2px solid #139c9e ;
+    border-radius: 25px;
+}
+#add-button{
+    background-color: #00d1b2;
+    text-align: center;
+    color: #ffffff;
+    font-size: 30px;
+    width: 50px;
+    height: 50px;
+    border: 0;
+    border-radius: 50%;   
+}
+#creat-account-button{
+    background-color: #2b78e4;
+    color: #ddeafb;
+    font-weight: bold;
+    width: 180px;
+    height: 30px;
+    border: 2px solid black;
+    box-shadow: 4px 4px  black;
+}
+button{
+    margin: 25px;
+}

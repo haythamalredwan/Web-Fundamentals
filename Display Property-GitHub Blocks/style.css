@@ -1,0 +1,33 @@
+.container {
+  background-color: #e8eced;
+  height: 880px;
+  width: 80%;
+  margin: auto;
+  text-align: center;
+  padding: 1px;
+}
+img {
+  height: 200px;
+}
+.row {
+  padding: 10px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin: 25px;
+}
+.first-row {
+  background-color: #58c4f1;
+}
+.second-row {
+  background-color: #d8b2d5;
+}
+.third-row {
+  background-color: #fcfcff;
+}
+h4 {
+  color: #ababac;
+}
+h4 a {
+  color: #8cc4ff;
+}

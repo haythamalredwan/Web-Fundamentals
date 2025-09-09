@@ -1,0 +1,16 @@
+Start
+    set n
+    if n <0
+        print "invalid number"
+        stop
+    else
+
+    set integer = 1
+    set sum = 0
+
+    for integer < = n 
+        integer = integer+1
+        sum = sum + integer
+        print "sum"
+
+End

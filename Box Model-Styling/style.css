@@ -1,0 +1,19 @@
+h1 {
+  background-color: #000000;
+  color: #ffffff;
+}
+span {
+  color: #00ffff;
+}
+h2 {
+  background-color: #663399;
+  color: #ffffff;
+  text-align: center;
+  font-style: italic;
+}
+p {
+  background-color: #9fc5f8;
+  text-align: right;
+  text-decoration: underline;
+  color: #21144e;
+}
